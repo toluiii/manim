@@ -1,4 +1,5 @@
 import { AnchorButton, Label } from "@/components/ui";
+import { FilmStartButton } from "@/components/film-mode";
 import { exam, exercises } from "@/content/exam";
 
 const howTo = [
@@ -39,11 +40,18 @@ export function Hero() {
             seulement recopier le résultat.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <AnchorButton href="#exercice-1">Commencer la correction</AnchorButton>
+            <FilmStartButton>Lancer le film</FilmStartButton>
+            <AnchorButton href="#exercice-1" variant="ghost">
+              Explorer par moi-même
+            </AnchorButton>
             <AnchorButton href="#index" variant="ghost">
-              Voir l&apos;index de l&apos;épreuve
+              Index de l&apos;épreuve
             </AnchorButton>
           </div>
+          <p className="mt-4 max-w-[52ch] text-[14px] leading-relaxed text-mute">
+            Un clic, puis plus rien à faire : la page défile toute seule, révèle chaque étape,
+            anime les figures et passe à l&apos;exercice suivant. Mettez en pause quand vous voulez.
+          </p>
         </div>
 
         <aside className="lg:col-span-4" aria-label="Fiche de l'épreuve">

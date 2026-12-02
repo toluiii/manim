@@ -1,6 +1,7 @@
 import { Hero } from "@/components/hero";
 import { ExerciseSection } from "@/components/exercise-section";
 import { AnchorButton } from "@/components/ui";
+import { FilmPlayer } from "@/components/film-mode";
 import { exam, exercises } from "@/content/exam";
 
 export default function Home() {
@@ -10,6 +11,15 @@ export default function Home() {
       {exercises.map((exercise) => (
         <ExerciseSection key={exercise.id} exercise={exercise} />
       ))}
+
+      <FilmPlayer
+        exercises={exercises.map((exercise) => ({
+          id: exercise.id,
+          number: exercise.number,
+          title: exercise.title,
+          stepCount: exercise.steps.length,
+        }))}
+      />
 
       <footer className="border-t border-rule">
         <div className="mx-auto flex max-w-[1280px] flex-col gap-6 px-4 py-12 sm:px-8 md:flex-row md:items-end md:justify-between">

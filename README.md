@@ -13,6 +13,15 @@ with synchronized animated visuals → key rules → model answer → generated 
 - **KaTeX** — all mathematical notation (HTML + MathML for screen readers)
 - **SVG** — complex plane, integer lattice, sequence plots, function graphs
 
+## Film mode (hands-free)
+
+One click on **“Lancer le film”** and the whole page plays like a video: it scrolls
+through every statement, student copy, diagnosis, correction step (with the animated
+figure), key rules and model answer, then moves to the next exercise — no further
+interaction needed. The floating player offers pause/resume, 0.75×–1.5× speed, a
+progress bar and stop. Any manual scroll, click or key press pauses the film so the
+viewer stays in control.
+
 ## Run
 
 ```bash

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion, useScroll, useSpring } from "framer-motion";
 import { exercises } from "@/content/exam";
+import { FILM_START_EVENT } from "@/components/film-mode";
 
 export function Header() {
   const { scrollYProgress } = useScroll();
@@ -53,6 +54,18 @@ export function Header() {
             ))}
           </ul>
         </nav>
+
+        <button
+          type="button"
+          data-film-start="true"
+          onClick={() => window.dispatchEvent(new Event(FILM_START_EVENT))}
+          className="hidden min-h-11 shrink-0 items-center gap-2 rounded-sm border border-rule px-3 text-[13px] font-medium text-ink transition-colors hover:border-ink hover:bg-paper-deep sm:inline-flex"
+        >
+          <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+            <path d="M3 2.2 10 6 3 9.8V2.2Z" fill="currentColor" />
+          </svg>
+          Film
+        </button>
 
         <span className="hidden shrink-0 font-mono text-[11px] uppercase tracking-[0.14em] text-mute lg:block">
           Session 2022
