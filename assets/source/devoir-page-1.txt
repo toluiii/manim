@@ -1,0 +1,41 @@
+EXAMENDUBACCALAUREAT
+Session principale
+REPUBLIQUETUNISIENNE
+SESSION2022
+Section:
+Epreuve:Mathematiques
+MINISTEREDEL'EDUCATION
+Sciences dePinformatique
+Duree:3h
+CoefficientdeI'epreuve:3
+N'd'inscription
+Le sujet comporte 4 pages, la page 4/4 est a rendre avec la copie
+Exercice1(5points):
+1)
+On considere dans C 1'équation(E):z-（4-3i)z+1-7i=0.
+a)Vérifier que (2+ i)²=3+4i.
+b) Resoudre (E).
+2)
+Le plan complexe est rapporte a un repere orthonorme direct (O,u,v). On considere
+les pointsA,Bet C d’affixes respectives z=3-i,Z=1-2i et Z。=1+ 3i
+On designe par ( ) le cercle de diametre BC].
+a) Calculer(zA-z)(zA-zc).
+b) En deduire que A appartient a ().
+Dans la suite de l'exercice,M designe un point du
+cercle () different de B et C.
+T
+3)
+On pose: Z = x+iy avec x et y deux reels.
+On note Q le centre de ().
+a)Verifier que Z=1+i
+et calculer QA.
+2
+b) Montrer que (x -1)²+(y-
+25
+4）
+Soit H le projete orthogonal du point M sur la droite (BC) et on designe par S laire
+du triangleMBC.
+a) Justifier que Z = 1+ iy.
+b)Montrer que S
+c)Determinerlesaffixes despointsMpour lesquelsS=5.
+Page1sur4

@@ -1,0 +1,48 @@
+Exercice 4(6points）:
+On donne dans lannexe jointe,la courbe (C) dans un repere orthonorme (O,i,i) de la
+fonction g definie sur R par: g(x) = 2e-1.
+1)
+En utilisant le graphique, determiner g(-ln2) et donner le signe de g sur R.
+2)
+On donne la fonction f definie sur R par f（c)= 2e(e-1) et on note （T) sa
+courbe representative dans le repere (O,ij).
+a)Determiner lim f(c)et interpreter graphiquement ce resultat.
+f(c)
+b) Determiner lim f(x) et lim
+et interpreter graphiquement ce resultat.
+2-→+00
+→+co
+3)
+a) Montrer que f'（x)=2eg(c)pour tout reel c.
+b)Vérifier que f（-In 2)=-
+et donner le tableau de variation de f.
+4
+a) Montrer que f（)- g(a)=2(e
+pour tout reel cet en deduire que (C)
+2-√2
+2+√2
+et （T) se coupent aux points:A(ln
+1-√2)etB(ln
+,1+√2).
+2
+2
+b) Determiner f(O) et donner le signe de f sur R.
+c) Tracer la courbe (T).
+5)
+Soit I 1'aire du domaine D du plan limité par la courbe (T), 1'axe (O,i) et les
+droites d’équations c=-ln2et c=0.
+a) Montrer que f(z) = (f'(x) - g'(z)) pour tout ree α .
+b) Montrer que I =
+c)Pour tout reel a<-ln2,on note I1aire du domaine Ddu plan limite par la
+courbe (T), 1l'axe (O,i) et les droites d’équations c = α et c = -ln2.
+=(f（a)-g(a)+
+Montrerque
+2
+4
+2-√2
+d) En deduire que I=I si et seulement si α=ln
+2
+2-√2
+e)Hachurer les domaines D et Dpour α=ln
+2
+Page3sur4
