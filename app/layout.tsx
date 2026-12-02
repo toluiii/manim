@@ -1,18 +1,17 @@
 import type { Metadata, Viewport } from "next";
 import "katex/dist/katex.min.css";
 import "./globals.css";
-import { Header } from "@/components/header";
 
 export const metadata: Metadata = {
-  title: "Correction guidée — Mathématiques · Bac 2022",
+  title: "Copie corrigée — Le film",
   description:
-    "Correction interactive du baccalauréat de mathématiques, section sciences de l'informatique, session principale 2022 : énoncés, copies commentées, étapes animées, règles clés et entraînement.",
+    "La correction du baccalauréat de mathématiques 2022 en film interactif : énoncés, copies commentées, étapes animées, règles clés et entraînement. Section sciences de l'informatique.",
   applicationName: "Copie corrigée",
   keywords: ["bac", "mathématiques", "correction", "sciences de l'informatique", "Tunisie", "2022"],
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6f3ec",
+  themeColor: "#0a0a0a",
   width: "device-width",
   initialScale: 1,
 };
@@ -24,7 +23,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a href="#contenu" className="skip-link no-print">
           Aller au contenu
         </a>
-        <Header />
         {children}
       </body>
     </html>
