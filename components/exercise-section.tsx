@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, MotionConfig, motion, useReducedMotion } from "framer-motion";
 import type { Exercise, Step } from "@/content/exam";
 import { MathBlock, MathText, MarkBadge } from "@/components/math";
 import { Button, Label } from "@/components/ui";
@@ -25,20 +25,17 @@ function StepCard({
   step,
   index,
   active,
-  filmId,
   registerRef,
 }: {
   step: Step;
   index: number;
   active: boolean;
-  filmId: string;
   registerRef: (el: HTMLElement | null) => void;
 }) {
   return (
     <motion.article
       ref={registerRef}
       data-index={index}
-      data-film-step={filmId}
       layout
       initial={{ opacity: 0, y: 18 }}
       animate={{ opacity: 1, y: 0 }}
@@ -162,27 +159,8 @@ export function ExerciseSection({ exercise }: { exercise: Exercise }) {
     window.setTimeout(() => scrollToStep(0), 60);
   }
 
-  // Remise à zéro silencieuse pour le mode film (sans défilement).
-  function resetForFilm() {
-    setPlaying(false);
-    setHasRevealed(false);
-    setVisibleCount(1);
-    setActiveStep(0);
-    setReplayKey((k) => k + 1);
-  }
-
   return (
     <section id={exercise.id} className="scroll-mt-24 border-t border-rule" aria-labelledby={`${exercise.id}-title`}>
-      <button
-        type="button"
-        data-film-reset={exercise.id}
-        onClick={resetForFilm}
-        className="hidden"
-        aria-hidden="true"
-        tabIndex={-1}
-      >
-        Réinitialiser
-      </button>
       <div className="mx-auto max-w-[1280px] px-4 py-14 sm:px-8 lg:py-20">
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Rail de marge : numéro, barème, navigation des étapes. */}
@@ -375,11 +353,7 @@ export function ExerciseSection({ exercise }: { exercise: Exercise }) {
                   </Button>
                   {visibleCount < steps.length ? (
                     <>
-                      <Button
-                        onClick={revealNext}
-                        className="min-h-10 px-4 text-[14px]"
-                        data-film-next={exercise.id}
-                      >
+                      <Button onClick={revealNext} className="min-h-10 px-4 text-[14px]">
                         Étape suivante
                       </Button>
                       <Button
@@ -409,7 +383,6 @@ export function ExerciseSection({ exercise }: { exercise: Exercise }) {
                       step={step}
                       index={i}
                       active={i === activeStep}
-                      filmId={`${exercise.id}-${i}`}
                       registerRef={(el) => {
                         stepRefs.current[i] = el;
                       }}
@@ -417,7 +390,7 @@ export function ExerciseSection({ exercise }: { exercise: Exercise }) {
                   ))}
                   {visibleCount < steps.length && (
                     <div className="no-print border-t border-rule py-6 pl-4 sm:pl-6">
-                      <Button onClick={revealNext} data-film-next={exercise.id}>
+                      <Button onClick={revealNext}>
                         Étape suivante · {steps[visibleCount].title}
                       </Button>
                     </div>
@@ -428,11 +401,13 @@ export function ExerciseSection({ exercise }: { exercise: Exercise }) {
                   <div className="sticky top-[78px] z-20 max-h-[250px] overflow-hidden bg-paper sm:max-h-none lg:top-28">
                     <div className="[&_figcaption]:hidden sm:[&_figcaption]:block [&_svg]:h-[190px] [&_svg]:w-full sm:[&_svg]:h-auto">
                       {Visual ? (
-                        <Visual
-                          state={visualState}
-                          replayKey={replayKey}
-                          onReplay={() => setReplayKey((k) => k + 1)}
-                        />
+                        <MotionConfig skipAnimations={Boolean(reduceMotion)}>
+                          <Visual
+                            state={visualState}
+                            replayKey={replayKey}
+                            onReplay={() => setReplayKey((k) => k + 1)}
+                          />
+                        </MotionConfig>
                       ) : null}
                     </div>
                   </div>

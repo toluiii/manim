@@ -10,8 +10,8 @@ export default function NotFound() {
         correction depuis l&apos;index de l&apos;épreuve.
       </p>
       <div className="mt-8 flex flex-wrap gap-3">
-        <AnchorButton href="/">Retour à la correction</AnchorButton>
-        <AnchorButton href="/#index" variant="ghost">
+        <AnchorButton href="/lecture">Retour à la correction</AnchorButton>
+        <AnchorButton href="/lecture#exercice-1" variant="ghost">
           Voir l&apos;index
         </AnchorButton>
       </div>
