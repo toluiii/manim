@@ -1,0 +1,47 @@
+Exercice 2(5 points):
+1)On considere dans ZxZ 1équation (E'): 3 -4y = 7.
+a)Verifier que (1, -1)est une solution de (E').
+b)Determiner les couples (c,y)de ZxZ solutions de(E').
+②
+Pour tout n e N,on considere les nombres a = 4n²+ 8n -3 et b = 3n²+ 6n - 4.
+On pose d = PGCD (an,b) .
+a)Verifier que pour tout n∈ N,a=4（n²+2n-1)+1 et b=3（n²+2n-1)-1
+et montrer que pour tout n e N, (a,b) est une solution de (E).
+b) Montrer que d=1 ou d=7.
+a) Vérifier que pour tout n e N, a - b =(n + 1)²et justifier que d, divise (n + 1)²
+3
+b)Recopier et completer le tableau suivant.
+Reste dela division euclidienne den par7
+0
+1
+2
+3
+4
+5
+6
+Reste de la division euclidienne de (n+1) par 7
+a) Montrer que si d =7 alors n = 6[7]
+4
+b) Montrer que si n = 6[7] alors a, et b, sont divisibles par 7.
+c) Determiner d suivant lesvaleurs de n
+Exercice 3(4 points):
+On considere la suite (U,) definie sur N par :
+U
+=e"U ;neN.
+n+1
+a) Calculer U,et U2 
+1
+b) Montrer par récurrence, que pour tout n e N, U, > 0.
+c) Justifier que pour tout n e N, em ≤1 et montrer que (U,) est decroisante.
+d) Montrer que la suite (U, ) est convergente.
+Soit (V) la suite definie sur Npar V = In(U).
+2
+a) Montrer que pour tout n e N,Vnt -V=-n
+-n（n-1)
+b) Montrer que pour tout n e N,V
+2
+3)
+a) Donner l'expression de U en fonction de n.
+b)DeterminerlimU
+n→+0
+Page2sur4
